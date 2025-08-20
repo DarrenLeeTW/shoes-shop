@@ -62,16 +62,6 @@ const products = [
     },
     {
         id: 7,
-        name: "Oxford 皮鞋",
-        brand: "Classic",
-        price: 4800,
-        category: "正裝鞋",
-        image: "https://images.unsplash.com/photo-1529955330-182421e7148b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
-        description: "經典 Oxford 皮鞋，採用頂級牛皮製作，精緻的工藝和優雅的設計。適合商務場合和正式活動，展現專業形象。",
-        sizes: ["US 7", "US 8", "US 9", "US 10", "US 11"]
-    },
-    {
-        id: 8,
         name: "Chelsea 靴",
         brand: "Premium",
         price: 6200,
